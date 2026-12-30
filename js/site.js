@@ -48,7 +48,8 @@
     const dotsEl = document.querySelector('.dots');
     const playBtn = document.querySelector('[data-car=play]');
     const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    let idx = 0, timer = null, userPaused = reduce, hover = false;
+    // data-autoplay="off" holds the first slide; remove the attribute to auto-advance again
+    let idx = 0, timer = null, userPaused = reduce || car.dataset.autoplay === 'off', hover = false;
     const dots = slides.map((s, i) => {
       const b = document.createElement('button');
       b.type = 'button';
