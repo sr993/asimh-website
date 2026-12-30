@@ -3,6 +3,7 @@ TITLE = "Amal Som Institute of Mental Health (ASIMH) | Community mental health i
 DESC = "ASIMH provides community-based mental health care, training, awareness and research from its campus in Teghari Village, Nadia, West Bengal."
 A = ICON["arrow"]
 BODY = f'''
+<a class="notice" href="events.html" data-until="2027-01-03T16:00:00+05:30"><span class="wrap"><b>MANAS MELA 2027</b><span>3rd January, Sunday, at the Manas campus</span><u>Event details</u></span></a>
 <section class="hero2" aria-labelledby="h1">
   <div class="wrap hero2-grid">
     <div class="hero2-copy" data-enter>
@@ -24,23 +25,27 @@ BODY = f'''
       </div>
       </div>
       <div class="carousel" role="region" aria-roledescription="carousel" aria-labelledby="eng-h" tabindex="0">
-      <a class="slide" href="outreach.html#wmhd-2025" aria-roledescription="slide" aria-label="1 of 5">
+      <a class="slide" href="events.html" aria-roledescription="slide" aria-label="1 of 6">
+        <div class="figure slide-art slide-event"><span>MANAS MELA<br>2027</span></div>
+        <p class="meta">3rd January, Sunday · Event</p><h3>Join the discussion on school mental health</h3>
+      </a>
+      <a class="slide" href="outreach.html#wmhd-2025" aria-roledescription="slide" aria-label="2 of 6">
         <div class="figure"><img src="img/community.jpg" alt="Health workers speaking with village women seated on a mat" loading="lazy" width="1100" height="575"></div>
         <p class="meta">October 2025 · Community session</p><h3>World Mental Health Day 2025</h3>
       </a>
-      <a class="slide" href="outreach.html#pledge" aria-roledescription="slide" aria-label="2 of 5">
+      <a class="slide" href="outreach.html#pledge" aria-roledescription="slide" aria-label="3 of 6">
         <div class="figure"><img src="img/pledge.jpg" alt="A woman signing the pledge cloth at an awareness event" loading="lazy" width="800" height="600" style="object-position:50% 30%"></div>
         <p class="meta">Awareness</p><h3>Signing the অঙ্গীকার pledge</h3>
       </a>
-      <a class="slide" href="outreach.html#jnm" aria-roledescription="slide" aria-label="3 of 5">
+      <a class="slide" href="outreach.html#jnm" aria-roledescription="slide" aria-label="4 of 6">
         <div class="figure"><img src="img/campus-group.jpg" alt="Nursing students and teachers in front of the institute" loading="lazy" width="800" height="600"></div>
         <p class="meta">Institutional visit</p><h3>JNM nursing staff and teachers visit the campus</h3>
       </a>
-      <a class="slide" href="outreach.html#survey" aria-roledescription="slide" aria-label="4 of 5">
+      <a class="slide" href="outreach.html#survey" aria-roledescription="slide" aria-label="5 of 6">
         <div class="figure"><img src="img/survey.jpg" alt="Field researchers interviewing women in a village courtyard" loading="lazy" width="800" height="577"></div>
         <p class="meta">Research</p><h3>Community mental health survey</h3>
       </a>
-      <a class="slide" href="journal-world-mental-health-day-2026.html" aria-roledescription="slide" aria-label="5 of 5">
+      <a class="slide" href="journal-world-mental-health-day-2026.html" aria-roledescription="slide" aria-label="6 of 6">
         <div class="figure slide-art" lang="bn"><span>বিশ্ব মানসিক<br>স্বাস্থ্য দিবস ২০২৬</span></div>
         <p class="meta">October 2026 · Journal</p><h3>World Mental Health Day 2026: Real Voices, Real Change</h3>
       </a>

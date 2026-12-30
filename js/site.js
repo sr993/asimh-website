@@ -97,6 +97,9 @@
     sync();
   }
 
+  // event notices disappear once the event is over
+  for (const n of document.querySelectorAll('[data-until]')) if (Date.now() > Date.parse(n.dataset.until)) n.hidden = true;
+
   const y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();
 }

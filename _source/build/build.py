@@ -15,7 +15,7 @@ ICON = {
 }
 MARK = '''<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="oklch(34% .07 155)"/><g fill="oklch(85% .16 90)"><ellipse cx="20" cy="12.5" rx="4.2" ry="6"/><ellipse cx="20" cy="27.5" rx="4.2" ry="6"/><ellipse cx="12.5" cy="20" rx="6" ry="4.2"/><ellipse cx="27.5" cy="20" rx="6" ry="4.2"/></g><circle cx="20" cy="20" r="3.2" fill="oklch(34% .07 155)"/></svg>'''
 
-NAV = [("index.html","Home"),("about.html","About"),("our-story.html","Our story"),("outreach.html","Outreach"),("journal.html","Journal"),("get-involved.html","Get involved")]
+NAV = [("index.html","Home"),("about.html","About"),("our-story.html","Our story"),("outreach.html","Outreach"),("events.html","Events"),("journal.html","Journal"),("get-involved.html","Get involved")]
 PHONE_HREF = "tel:+919007056666"; PHONE = "+91 90070 56666"; EMAIL = "asimh0023@gmail.com"
 ADDR = "Teghari Village, Madanpur, Nadia, West Bengal, India"
 
@@ -57,7 +57,7 @@ def page(fname, title, desc, body, cur=None):
 <meta name="theme-color" content="#1f4a33">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,600;0,7..72,700;1,7..72,500&family=Tiro+Bangla&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=8">
+<link rel="stylesheet" href="css/site.css?v=9">
 </head>
 <body>
 {header(cur)}
@@ -65,7 +65,7 @@ def page(fname, title, desc, body, cur=None):
 {body}
 </main>
 {footer()}
-<script src="js/site.js?v=8"></script>
+<script src="js/site.js?v=9"></script>
 </body>
 </html>'''
 
